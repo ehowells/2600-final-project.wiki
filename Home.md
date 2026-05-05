@@ -78,7 +78,7 @@ In order to interpret the performance between the three models, we compared the 
 
 <img width="50%" alt="roc" src="https://github.com/user-attachments/assets/d28b776b-1ff9-49b2-af27-3e66b0ba3b27" />
 
-**Figure 5**: Receiver Operating Characteristic (ROC) curve for logistic regression
+**Figure 5**: Receiver Operating Characteristic (ROC) curve for logistic regression.
 
 The gradient boosting classifier had the highest misclassification rate, being outperformed by the random forest by 2.42%. Interestingly, by tuning the gradient boosting model, the misclassification rate rose from 9.7% to 12.1%. This is due to the idea that the grid search tunes hyperparameters to obtain the best cross-validation accuracy, which was found to be an average of 93% (meaning an average misclassification rate of 7% across the 5 folds). The dataset is small enough that a lucky cross-validation fold can drastically improve model accuracy, while an unlucky test split inflates the misclassification rate.
 To further evaluate our models’ performances, we generated confusion matrices for each model, shown in Figure 6. The matrix for logistic regression uses a label of 0 for no disorder and 1 for having a disorder, while the other two use 0 to indicate insomnia, 1 for no disorder, and 2 for sleep apnea. The matrices indicate that all three models performed very well when detecting whether an individual has a sleep disorder. However, between the random forest and gradient boosting model, they both struggled to differentiate between sleep apnea and insomnia due to overlapping causes and symptoms.
