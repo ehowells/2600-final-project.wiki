@@ -95,11 +95,11 @@ If we were able to apply these models to similar data sets in the real world, we
 
 
 # 7 References
-Imran, A. (2026, March 27). Sleep & Lifestyle Study. Kaggle. https://www.kaggle.com/datasets/ayeshaimran1619/sleep-and-lifestyle-study
+Imran, A. (2026, March 27). _Sleep & Lifestyle Study_. Kaggle. https://www.kaggle.com/datasets/ayeshaimran1619/sleep-and-lifestyle-study
 
-National Indicator Report Details Importance of OSA Diagnosis, Treatment. American Academy of Sleep Medicine. (2023, April 4). https://aasm.org/new-national-indicator-report-details-importance-prompt-sleep-apnea-diagnosis-treatment/
+_National Indicator Report Details Importance of OSA Diagnosis, Treatment_. American Academy of Sleep Medicine. (2023, April 4). https://aasm.org/new-national-indicator-report-details-importance-prompt-sleep-apnea-diagnosis-treatment/
 
-U.S. Department of Health and Human Services. (2025, January 9). What is Sleep Apnea?. National Heart Lung and Blood Institute. https://www.nhlbi.nih.gov/health/sleep-apnea
+U.S. Department of Health and Human Services. (2025, January 9). _What is Sleep Apnea?_. National Heart Lung and Blood Institute. https://www.nhlbi.nih.gov/health/sleep-apnea
 
-What Can Fix Insomnia?. Cleveland Clinic. (2026, January 6). https://my.clevelandclinic.org/health/diseases/12119-insomnia
+_What Can Fix Insomnia?_. Cleveland Clinic. (2026, January 6). https://my.clevelandclinic.org/health/diseases/12119-insomnia
 
